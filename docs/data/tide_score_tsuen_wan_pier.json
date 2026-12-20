@@ -22,183 +22,183 @@
     }
   ],
   "status": "ok",
-  "overall_score": 46.1,
+  "overall_score": 44.1,
   "hourly_scores": [
     {
       "hour": 1,
       "height_m": 1.16,
       "tide_score": 14.5,
-      "wind_score": 45.0,
-      "final_score": 26.7
+      "wind_score": 40.0,
+      "final_score": 24.7
     },
     {
       "hour": 2,
       "height_m": 1.24,
       "tide_score": 21.0,
-      "wind_score": 45.0,
-      "final_score": 30.6
+      "wind_score": 40.0,
+      "final_score": 28.6
     },
     {
       "hour": 3,
       "height_m": 1.36,
       "tide_score": 30.6,
-      "wind_score": 45.0,
-      "final_score": 36.4
+      "wind_score": 40.0,
+      "final_score": 34.4
     },
     {
       "hour": 4,
       "height_m": 1.45,
       "tide_score": 37.9,
-      "wind_score": 45.0,
-      "final_score": 40.7
+      "wind_score": 40.0,
+      "final_score": 38.7
     },
     {
       "hour": 5,
       "height_m": 1.52,
       "tide_score": 43.5,
-      "wind_score": 45.0,
-      "final_score": 44.1
+      "wind_score": 40.0,
+      "final_score": 42.1
     },
     {
       "hour": 6,
       "height_m": 1.54,
       "tide_score": 45.2,
-      "wind_score": 45.0,
-      "final_score": 45.1
+      "wind_score": 40.0,
+      "final_score": 43.1
     },
     {
       "hour": 7,
       "height_m": 1.52,
       "tide_score": 43.5,
-      "wind_score": 45.0,
-      "final_score": 44.1
+      "wind_score": 40.0,
+      "final_score": 42.1
     },
     {
       "hour": 8,
       "height_m": 1.45,
       "tide_score": 37.9,
-      "wind_score": 45.0,
-      "final_score": 40.7
+      "wind_score": 40.0,
+      "final_score": 38.7
     },
     {
       "hour": 9,
       "height_m": 1.35,
       "tide_score": 29.8,
-      "wind_score": 45.0,
-      "final_score": 35.9
+      "wind_score": 40.0,
+      "final_score": 33.9
     },
     {
       "hour": 10,
       "height_m": 1.25,
       "tide_score": 21.8,
-      "wind_score": 45.0,
-      "final_score": 31.1
+      "wind_score": 40.0,
+      "final_score": 29.1
     },
     {
       "hour": 11,
       "height_m": 1.21,
       "tide_score": 18.5,
-      "wind_score": 45.0,
-      "final_score": 29.1
+      "wind_score": 40.0,
+      "final_score": 27.1
     },
     {
       "hour": 12,
       "height_m": 1.27,
       "tide_score": 23.4,
-      "wind_score": 45.0,
-      "final_score": 32.0
+      "wind_score": 40.0,
+      "final_score": 30.0
     },
     {
       "hour": 13,
       "height_m": 1.43,
       "tide_score": 36.3,
-      "wind_score": 45.0,
-      "final_score": 39.8
+      "wind_score": 40.0,
+      "final_score": 37.8
     },
     {
       "hour": 14,
       "height_m": 1.64,
       "tide_score": 53.2,
-      "wind_score": 45.0,
-      "final_score": 49.9
+      "wind_score": 40.0,
+      "final_score": 47.9
     },
     {
       "hour": 15,
       "height_m": 1.87,
       "tide_score": 71.8,
-      "wind_score": 45.0,
-      "final_score": 61.1
+      "wind_score": 40.0,
+      "final_score": 59.1
     },
     {
       "hour": 16,
       "height_m": 2.05,
       "tide_score": 86.3,
-      "wind_score": 45.0,
-      "final_score": 69.8
+      "wind_score": 40.0,
+      "final_score": 67.8
     },
     {
       "hour": 17,
       "height_m": 2.16,
       "tide_score": 95.2,
-      "wind_score": 45.0,
-      "final_score": 75.1
+      "wind_score": 40.0,
+      "final_score": 73.1
     },
     {
       "hour": 18,
       "height_m": 2.22,
       "tide_score": 100.0,
-      "wind_score": 45.0,
-      "final_score": 78.0
+      "wind_score": 40.0,
+      "final_score": 76.0
     },
     {
       "hour": 19,
       "height_m": 2.19,
       "tide_score": 97.6,
-      "wind_score": 45.0,
-      "final_score": 76.5
+      "wind_score": 40.0,
+      "final_score": 74.5
     },
     {
       "hour": 20,
       "height_m": 2.05,
       "tide_score": 86.3,
-      "wind_score": 45.0,
-      "final_score": 69.8
+      "wind_score": 40.0,
+      "final_score": 67.8
     },
     {
       "hour": 21,
       "height_m": 1.82,
       "tide_score": 67.7,
-      "wind_score": 45.0,
-      "final_score": 58.6
+      "wind_score": 40.0,
+      "final_score": 56.6
     },
     {
       "hour": 22,
       "height_m": 1.51,
       "tide_score": 42.7,
-      "wind_score": 45.0,
-      "final_score": 43.6
+      "wind_score": 40.0,
+      "final_score": 41.6
     },
     {
       "hour": 23,
       "height_m": 1.21,
       "tide_score": 18.5,
-      "wind_score": 45.0,
-      "final_score": 29.1
+      "wind_score": 40.0,
+      "final_score": 27.1
     },
     {
       "hour": 24,
       "height_m": 0.98,
       "tide_score": 0.0,
-      "wind_score": 45.0,
-      "final_score": 18.0
+      "wind_score": 40.0,
+      "final_score": 16.0
     }
   ],
-  "wind_score": 45.0,
+  "wind_score": 40.0,
   "tide_score_today": 49.3,
   "has_rain": false,
-  "wind_direction": 0,
-  "wind_text": "北風5至6級，初時離岸及高地間中8級。",
+  "wind_direction": 45,
+  "wind_text": "北至東北風4至5級，初時離岸及高地6級。",
   "data_source_note": "風向來自天文台9天預報文字解析（逐日，非逐小時實測值），準確度有限。潮汐來自工作流A(HHOT)。",
-  "updated_at": "2026-12-20T02:52:15.877943+00:00",
+  "updated_at": "2026-12-20T08:52:45.830784+00:00",
   "date": "2026-12-20"
 }
